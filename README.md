@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:06.12.2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -348,8 +348,9 @@ Publish the website in the LocalHost.
 ```
 
 ## OUTPUT:
+![alt text](../{8E6EE4EA-213D-48B3-B72C-075B2F5DA3B2}.png)
+![alt text](../{A3905D4F-25F6-4493-AEC5-004530AAE23C}.png)
 
-![alt text]({8E6EE4EA-213D-48B3-B72C-075B2F5DA3B2}.png)
-![alt text]({A3905D4F-25F6-4493-AEC5-004530AAE23C}.png)
+
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
